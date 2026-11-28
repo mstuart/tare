@@ -15,8 +15,8 @@ const VERSION = process.env.TARE_VERSION || `v${pkg.version}`;
 const BASE =
   process.env.TARE_DOWNLOAD_BASE ||
   `https://github.com/${REPO}/releases/download/${VERSION}`;
-const SHA256_PATTERN = /^[a-fA-F0-9]{64}$/;
-const WHITESPACE_PATTERN = /\s+/;
+const SHA256_PATTERN = /^[a-fA-F0-9]{64}$/u;
+const WHITESPACE_PATTERN = /\s+/u;
 
 function target() {
   const arch = { arm64: "aarch64", x64: "x86_64" }[process.arch];
