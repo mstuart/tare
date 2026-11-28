@@ -42,8 +42,8 @@
     "test": "node test/adapters.test.js && node test/install.test.js"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15",
-    "ultracite": "7.12.4"
+    "@biomejs/biome": "2.6.8",
+    "ultracite": "8.3.1"
   },
   "engines": {
     "node": ">=18"
